@@ -11,12 +11,9 @@ Desenvolvedor focado na criação de sistemas SaaS, ERPs, aplicativos mobile e s
 | Projeto | Descrição / Foco | Tecnologia |
 | :--- | :--- | :--- |
 | [**SaaS-Mobile-Oficinas**](https://github.com/ArthurVitor1489/SaaS-Mobile-Oficinas) | Sistema SaaS mobile voltado para gestão de oficinas ⭐ | TypeScript |
+| [**Agua-Gestao-Mobile**](https://github.com/ArthurVitor1489/Agua-Gestao-Mobile) | Aplicativo mobile para gestão de distribuição de água | TypeScript |
 | [**FabricaFlow-SaaS**](https://github.com/ArthurVitor1489/FabricaFlow-SaaS) | Plataforma SaaS para gestão e fluxo de fábricas | TypeScript |
 | [**Graphic-ERP-SaaS**](https://github.com/ArthurVitor1489/Graphic-ERP-SaaS) | Sistema ERP SaaS para gestão gráfica | TypeScript |
-| [**BarberAI**](https://github.com/ArthurVitor1489/BarberAI) | Solução inteligente com IA para barbearias | TypeScript |
-| [**Quiz-ia**](https://github.com/ArthurVitor1489/Quiz-ia) | Aplicação de quiz integrada com Inteligência Artificial | TypeScript |
-| [**Agua-Gestao-Mobile**](https://github.com/ArthurVitor1489/Agua-Gestao-Mobile) | Aplicativo mobile para gestão de distribuição de água | TypeScript |
-| [**Quanto-Gastei-**](https://github.com/ArthurVitor1489/Quanto-Gastei-) | Controle financeiro pessoal | TypeScript |
 
 ---
 
@@ -28,11 +25,4 @@ Desenvolvedor focado na criação de sistemas SaaS, ERPs, aplicativos mobile e s
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
 
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ArthurVitor1489&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurVitor1489&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
