@@ -6,15 +6,6 @@ Software Engineer focused on building SaaS platforms, ERPs, mobile applications,
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description / Focus | Tech |
-| :--- | :--- | :--- |
-| [**SaaS-Mobile-Oficinas**](https://github.com/ArthurVitor1489/SaaS-Mobile-Oficinas) | Multi-tenant & offline-first mobile SaaS for auto repair shop management ⭐ | TypeScript |
-| [**Agua-Gestao-Mobile**](https://github.com/ArthurVitor1489/Agua-Gestao-Mobile) | Mobile app for water and gas distribution management | TypeScript |
-| [**FabricaFlow-SaaS**](https://github.com/ArthurVitor1489/FabricaFlow-SaaS) | SaaS platform for factory management and workflows | TypeScript |
-| [**Graphic-ERP-SaaS**](https://github.com/ArthurVitor1489/Graphic-ERP-SaaS) | SaaS ERP system for print shop management | TypeScript |
-
 ---
 
 ### 🛠️ Core Technologies
